@@ -1,9 +1,9 @@
 services:
   zmk:
     image: docker.io/zmkfirmware/zmk-dev-arm:stable
-    container_name: zmk_dev
+    container_name: zmk_splitkb_halcyon_ferris
     volumes:
       - ../zmk-workspace:/zmk-workspace
-      - ./:/zmk-workspace/zmk-kyria-rev4
+      - ./:/zmk-workspace/zmk-splitkb-halcyon-ferris
     working_dir: /zmk-workspace
     command: sleep infinity

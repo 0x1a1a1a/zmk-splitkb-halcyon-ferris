@@ -2,8 +2,6 @@ manifest:
   remotes:
     - name: splitkb
       url-base: https://github.com/splitkb
-    - name: oleksandrmaslov
-      url-base: https://github.com/oleksandrmaslov
   projects:
     - name: zmk
       remote: splitkb
@@ -11,9 +9,6 @@ manifest:
       import: app/west.yml
     - name: zmk-halcyon-module
       remote: splitkb
-      revision: main
-    - name: zmk-pointing-acceleration
-      remote: oleksandrmaslov
       revision: main
   self:
     path: config

@@ -1,3 +1,0 @@
-&trackpad {
-    /delete-property/ primary-tap-enable;
-};
