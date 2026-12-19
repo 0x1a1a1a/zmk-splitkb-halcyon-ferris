@@ -1,0 +1,9 @@
+services:
+  zmk:
+    image: docker.io/zmkfirmware/zmk-dev-arm:stable
+    container_name: zmk_dev
+    volumes:
+      - ../zmk-workspace:/zmk-workspace
+      - ./:/zmk-workspace/zmk-kyria-rev4
+    working_dir: /zmk-workspace
+    command: sleep infinity
