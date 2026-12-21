@@ -131,10 +131,10 @@
     // CTRL1 - Controls 1
     layer_controls_1 {
       bindings = <
-        &kp MINIM       &to SPEC2       &to SPEC1       &to NAV         &kp RCAST                       &kp DND         &to NUM         &to GAME        &trans          &trans
+        &kp MINIM       &trans          &to NAV         &to CTRL2       &kp RCAST                       &kp DND         &to NUM         &to GAME        &trans          &trans
         &kp HIDE        &kp ESC         &kp TAB         &kp ENTER       &kp EMOJI                       &kp SCR         &kp RGUI        &kp RALT        &kp RSHFT       &kp RCTRL
-        &kp MCTRL       &kp NOTIF       &ltr_en         &ltr_ua         &to CTRL2                       &to CTRL2       &ltr_ua         &ltr_en         &trans          &trans
-                                                        &trans          &trans                          &kp DEL         &trans
+        &kp NOTIF       &to SPEC2       &to SPEC1       &ltr_en         &trans                          &trans          &ltr_ua         &trans          &trans          &trans
+                                                        &trans          &trans                          &trans          &trans
       >;
     };
 
@@ -142,7 +142,7 @@
     // CTRL2 - Controls 2
     layer_controls2 {
       bindings = <
-        &trans          &kp DESK_L      &trans          &kp DESK_R      &trans                          &kp C_VOL_UP    &kp C_BRI_UP    &trans          &trans          &trans
+        &trans          &kp DESK_L      &kp MCTRL       &kp DESK_R      &trans                          &kp C_VOL_UP    &kp C_BRI_UP    &trans          &trans          &trans
         &kp SELALL      &trans          &trans          &trans          &trans                          &kp C_VOL_DN    &kp C_BRI_DN    &trans          &trans          &trans
         &kp M_UNDO      &kp M_CUT       &kp M_COPY      &kp M_PST       &kp M_XPST                      &trans          &trans          &trans          &trans          &trans
                                                         &trans          &trans                          &trans          &trans
