@@ -131,9 +131,9 @@
     // CTRL1 - Controls 1
     layer_controls_1 {
       bindings = <
-        &kp MINIM       &trans          &to NAV         &to CTRL2       &kp RCAST                       &kp DND         &to NUM         &to GAME        &trans          &trans
-        &kp HIDE        &kp ESC         &kp TAB         &kp ENTER       &kp EMOJI                       &kp SCR         &kp RGUI        &kp RALT        &kp RSHFT       &kp RCTRL
-        &kp NOTIF       &to SPEC2       &to SPEC1       &ltr_en         &trans                          &trans          &ltr_ua         &trans          &trans          &trans
+        &kp MINIM       &kp DESK_L      &kp MCTRL       &kp DESK_R      &kp RCAST                       &kp NOTIF       &to SPEC1       &to SPEC2       &trans          &kp HIDE
+        &kp SELALL      &to NAV         &to CTRL2       &ltr_en         &kp EMOJI                       &trans          &ltr_ua         &to NUM         &to GAME        &trans
+        &kp M_UNDO      &kp M_CUT       &kp M_COPY      &kp M_PST       &trans                          &trans          &kp SCR         &kp DND         &trans          &trans
                                                         &trans          &trans                          &trans          &trans
       >;
     };
@@ -142,9 +142,9 @@
     // CTRL2 - Controls 2
     layer_controls2 {
       bindings = <
-        &trans          &kp DESK_L      &kp MCTRL       &kp DESK_R      &trans                          &kp C_VOL_UP    &kp C_BRI_UP    &trans          &trans          &trans
-        &kp SELALL      &trans          &trans          &trans          &trans                          &kp C_VOL_DN    &kp C_BRI_DN    &trans          &trans          &trans
-        &kp M_UNDO      &kp M_CUT       &kp M_COPY      &kp M_PST       &kp M_XPST                      &trans          &trans          &trans          &trans          &trans
+        &trans          &trans          &trans          &trans          &trans                          &trans          &kp C_BRI_DN    &kp C_BRI_UP    &trans          &trans
+        &trans          &kp ESC         &kp TAB         &kp ENTER       &trans                          &trans          &kp RGUI        &kp RALT        &kp RSHFT       &kp RCTRL
+        &trans          &trans          &trans          &trans          &trans                          &trans          &kp C_VOL_DN    &kp C_VOL_UP    &trans          &trans
                                                         &trans          &trans                          &trans          &trans
       >;
     };
