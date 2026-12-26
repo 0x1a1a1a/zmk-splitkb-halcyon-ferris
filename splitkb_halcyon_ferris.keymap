@@ -131,7 +131,7 @@
     // CTRL1 - Controls 1
     layer_controls_1 {
       bindings = <
-        &kp MINIM       &kp DESK_L      &kp MCTRL       &kp DESK_R      &kp RCAST                       &kp NOTIF       &to SPEC1       &to SPEC2       &trans          &kp HIDE
+        &kp HIDE        &kp DESK_L      &kp MCTRL       &kp DESK_R      &kp RCAST                       &kp NOTIF       &to SPEC1       &to SPEC2       &trans          &kp MINIM
         &kp SELALL      &to NAV         &to CTRL2       &ltr_en         &kp EMOJI                       &trans          &ltr_ua         &to NUM         &to GAME        &trans
         &kp M_UNDO      &kp M_CUT       &kp M_COPY      &kp M_PST       &trans                          &trans          &kp SCR         &kp DND         &trans          &trans
                                                         &trans          &trans                          &trans          &trans

@@ -68,5 +68,5 @@ west build \
 cp build/dongle/zephyr/zmk.uf2 "$OUT_DIR/firmware_dongle.uf2"
 cp build/left/zephyr/zmk.uf2 "$OUT_DIR/firmware_unit_left.uf2"
 cp build/right/zephyr/zmk.uf2 "$OUT_DIR/firmware_unit_right.uf2"
-cp build/reset_wireless/zephyr/zmk.uf2 "$OUT_DIR/firmware_reset_units.uf2"
-cp build/reset_dongle/zephyr/zmk.uf2 "$OUT_DIR/firmware_reset_dongle.uf2"
+cp build/reset_wireless/zephyr/zmk.uf2 "$OUT_DIR/firmware_unit_reset.uf2"
+cp build/reset_dongle/zephyr/zmk.uf2 "$OUT_DIR/firmware_dongle_reset.uf2"
